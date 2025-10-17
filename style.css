@@ -1,0 +1,113 @@
+/* Container Utama */
+.profile-section {
+    width: 80%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border: 2px solid #4a90e2;
+    border-radius: 10px;
+    text-align: center;
+    box-sizing: border-box;
+    background-image: url('https://via.placeholder.com/1200x600.png?text=Web+Programming+Module+CSS+Element'); /* Ganti dengan path gambar kedua */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Foto Profil */
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    background-image: url('https://i.imgur.com/your-image-path.jpg'); /* Ganti dengan path gambar pertama */
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    border: 4px solid #4a90e2;
+}
+
+/* Judul Nama */
+h1 {
+    color: #2d3748;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2); /* Efek bayangan untuk kontras */
+}
+
+/* Judul Posisi */
+.title {
+    color: #4a90e2;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+/* Deskripsi */
+.description {
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    padding: 0 20px;
+    background-color: rgba(248, 249, 250, 0.9); /* Latar semi-transparan untuk teks agar terbaca */
+}
+
+/* Kontak */
+.contact-info {
+    margin-top: 20px;
+}
+
+.contact-link {
+    color: #4a90e2;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 8px 15px;
+    border: 1px solid #4a90e2;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+    background-color: #4a90e2;
+    color: white;
+}
+
+/* Pseudo-element untuk dekorasi */
+.profile-section::before {
+    content: "👨‍💻";
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.contact-link::after {
+    content: " 📧";
+    display: inline-block;
+    margin-left: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .profile-section {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .profile-photo {
+        width: 120px;
+        height: 120px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .title {
+        font-size: 1rem;
+    }
+
+    .description {
+        font-size: 0.9rem;
+    }
+}
